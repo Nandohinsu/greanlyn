@@ -1,0 +1,12 @@
+services:
+  autoclips:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - autoclips_data:/data
+    restart: unless-stopped
+volumes:
+  autoclips_data:
